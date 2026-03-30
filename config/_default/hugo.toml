@@ -1,0 +1,27 @@
+# -- Site Configuration --
+theme = "blowfish"
+baseURL = "https://jasonmatthews.me/"
+title = "Jason Matthews | Industrial Automation & Embedded"
+defaultContentLanguage = "en"
+
+enableRobotsTXT = true
+
+# Change summaryLength to 30 so recruiters see a snippet of your project descriptions
+summaryLength = 30 
+
+buildDrafts = false
+buildFuture = false
+enableEmoji = true
+
+[pagination]
+  pagerSize = 25 # 100 is a bit high; 25 keeps the page snappy
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  author = "authors"
+  series = "series"
+
+[outputs]
+  # Blowfish needs JSON for the search function to work correctly
+  home = ["HTML", "RSS", "JSON"]
