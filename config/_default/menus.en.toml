@@ -10,6 +10,23 @@
 # overridden by providing a weight value. The menu will then be
 # ordered by weight from lowest to highest.
 
+
+[[main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 10
+
+[[main]]
+  name = "Labs"
+  url = "/labs/"
+  weight = 20
+
+[[main]]
+  name = "About"
+  url = "/about/"
+  weight = 30
+
+
 #[[main]]
 #  name = "Blog"
 #  pageRef = "posts"
