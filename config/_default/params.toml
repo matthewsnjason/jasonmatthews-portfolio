@@ -73,7 +73,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showAuthor = true
   # showAuthorBottom = false
   showHero = false
-  # heroStyle = "basic" # valid options: basic, big, background, thumbAndBackground
+  # heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
   layoutBackgroundBlur = true # only used when heroStyle equals background or thumbAndBackground
   layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
   showBreadcrumbs = false
@@ -184,12 +184,14 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   # adsense = ""
 
 [author]
-name = "Jason Matthews"
+name = "Arianna Matthews"
 # image = "x"
 headline = "Embedded Systems & Industrial PLC Student"
 bio = "Specializing in the convergence of IT and OT. Focused on SCADA, Building Automation Systems (BAS), and Industrial Retrofitting."
 links = [
-  { linkedin = "x"},
-  { github = "x"},
-  { email = "x"}
+#  { linkedin = "x"},
+#  { github = "x"},
+  { email = "x"},
+#  { hashnode = "x"},
+# { dev = "x"}
 ]
