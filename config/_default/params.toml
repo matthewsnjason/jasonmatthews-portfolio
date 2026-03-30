@@ -184,7 +184,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   # adsense = ""
 
 [author]
-name = "Arianna Matthews"
+name = "Jason Matthews"
 # image = "x"
 headline = "Embedded Systems & Industrial PLC Student"
 bio = "Specializing in the convergence of IT and OT. Focused on SCADA, Building Automation Systems (BAS), and Industrial Retrofitting."
